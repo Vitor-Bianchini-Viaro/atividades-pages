@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6rem;
+    color: #333;
+    background: linear-gradient(90deg, #000000 50%, rgb(180, 45, 11) 100%);
+}
+
+main {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 0 2rem;
+}
+
+.formulario-section {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgb(0,0,0,0.1);
+}
+
+.formulario-section h2 {
+    color: rgba(230, 122, 0, 0.842);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+fieldset {
+    border: 2px double #ce4202;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+legend {
+    font-weight: bold;
+    color: rgb(224, 3, 3);
+    padding: 0 0.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #333;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9%; 
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #f70000;
+    box-shadow: 0 0 5px rgba(216, 73, 6, 0.3);
+}
+
+.radius-group, .checkbox-group {
+    display: flex;
+    gap:1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.radius-group input, .checkbox-group input {
+    width: auto;
+    margin-right: 0.5rem;
+    margin-bottom: 0;
+}
+
+.radius-group label, .checkbox-group label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.botoes {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+button {
+    background: linear-gradient(135deg, #000000 30%, rgb(240, 117, 2) 100%);
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 0 0.5rem;
+    transition: transform 0.2%;
+}
+
+button.hover{
+    transform: translateY(2px);
+}
+
+button[type="reset"] {
+    background-color: #78cfcf;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+div.welcome {
+    background-color: rgb(206, 101, 16);
+    border:2px solid black;
+    border-radius: 3px;
+    padding: 30px;
+    margin: 10px;
+    width: 1580px;
+}
+
+
+div.um{
+    border:5px solid rgb(255, 1, 1);
+    border-radius: 15px;
+    background-color:#333;
+    padding: 50px;
+    margin: 50px;
+}
+
+
+h1.b{
+    color:white;
+    font-size: 30px;
+}
+
+ul.b{
+    color: white;
+}
+
+img{
+    border: 20px solid gold;
+    border-radius: 15px;
+}
+
+img.m{
+    width: 800px;
+    height: 600px;
+
+}
+
+div.logo{
+    border:2px solid black;
+    border-radius: 3px;
+    padding: 30px;
+    margin: 10px;
+    width: 1540px;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+} 
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #eb5e00;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0.5rem 1rem;
+}
+
+h3{
+    color:white;
+}
+
+h1{
+    color: white;
+}

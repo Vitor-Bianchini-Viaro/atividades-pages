@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <main>
+        <section class="formulario-section">
+        <header>
+        <nav>
+            <div class="logo">
+                <h1>titulo</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="formulario.html">formulario</a></li>
+                <li><a href="sobre.html">sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+            <h2>Inscrição do </h2>
+
+            <form method="get" action="enviaparabancodedados.php"  class="formulario">
+                <fieldset>
+                    <legend>Dados pessoais</legend>
+
+                    <label for="nome"> Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="cpf">CPF (somente os número):</label>
+                    <input type="number" id="cpf" name="cpf" required>
+
+                    <label for="rg">RG (somente os número):</label>
+                    <input type="number" id="rg" name="rg" required>
+
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone">
+
+                    <label for="date">Data de nadcimento:</label>
+                    <input type="date" id="date" name="date">
+
+                    <label for="senha">Crie uma senha:</label>
+                    <input type="password" id="senha" name="senha">
+
+                    <label for="senha">Confirme sua senha:</label>
+                    <input type="password" id="senha" name="senha">
+
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pagamento</legend>
+
+                    <label for="money">Escolha o plano</label>
+                    <select id="money" name="money" required>
+                        <option value="">Selecione o plano </option>
+                        <option value="basico">Básico (1 tela, SD)</option>
+                        <option value="padrao">Padrão (2 telas, 4k)</option>
+                        <option value="premium">Premium (4 telas, 8K)</option>
+                    </select>
+
+                    <label>Forma de pagamento</label>
+                    <div class="radio-group">
+                
+                    <input type="radio" id="card" name="pagamento" value="card">
+                    <label for="card">Cartão de crédito / debito</label>
+
+                    <input type="radio" id="pix" name="pagamento" value="pix">
+                    <label for="pix">Pix</label>
+
+                    <input type="radio" id="boleto" name="pagamento" value="boleto">
+                    <label type="boleto">Boleto</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                <legend>Configuração de conta</legend>
+                
+                <label>Preferência de conteúdo</label>
+                <div class="checkbox.group">
+                    <input type="checkbox" id="manhã" name="horarios" value="manhã">
+                    <label for="manhã">Ação</label>
+
+                    <input type="checkbox" id="tarde" name="horarios" value="tarde">
+                    <label for="tarde">Comédia</label>
+
+                    <input type="checkbox" id="noite" name="horarios" value="noite">
+                    <label for="noite">Drama</label>
+
+                    <input type="checkbox" id="manhã" name="horarios" value="manhã">
+                    <label for="manhã">Terror</label>
+
+                    <input type="checkbox" id="tarde" name="horarios" value="tarde">
+                    <label for="tarde">Romances</label>
+
+                    <input type="checkbox" id="noite" name="horarios" value="noite">
+                    <label for="noite">Animes</label>
+
+                    <input type="checkbox" id="manhã" name="horarios" value="manhã">
+                    <label for="manhã">Documentários</label>
+                </div>
+                <br>
+                <hr>
+                
+                <div class="botoes">
+                    <button type="submit">Concluir Inscrição</button>
+                    <button type="reset">Limpar Formulario</button>
+                </div>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 InfinityPlay. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
